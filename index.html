@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | Дмитрий Чехович</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        :root { --primary:#1f2933; --secondary:#3b82f6; --light:#f9fafb; --gray:#6b7280; }
+        body { line-height:1.6; background:#f3f4f6; color:#111827; }
+        .container { max-width:1100px; margin:0 auto; padding:0 20px; }
+        header { background:linear-gradient(135deg,#111827,#1f2933); color:white; text-align:center; padding:3rem 0; }
+        .profile-img { width:160px; height:160px; border-radius:50%; border:4px solid rgba(255,255,255,.3); margin-bottom:1rem; object-fit:cover; }
+        h1 { font-size:2.4rem; }
+        .tagline { font-size:1.2rem; color:#e5e7eb; margin:.5rem 0 1rem; }
+        .social-links a { color:white; margin:0 10px; font-size:1.4rem; }
+        section { padding:4rem 0; }
+        h2 { text-align:center; font-size:2rem; margin-bottom:2rem; }
+        .about-content { display:grid; grid-template-columns:1fr 1fr; gap:3rem; }
+        .about-text p { margin-bottom:1rem; color:var(--gray); }
+        .skills ul { list-style:none; }
+        .skills li { margin-bottom:.6rem; }
+        .project { background:white; padding:1.5rem; border-radius:10px; margin-bottom:1.5rem; box-shadow:0 4px 12px rgba(0,0,0,0.05); }
+        .project h3 { margin-bottom:.5rem; }
+        .project a { color:var(--secondary); text-decoration:none; }
+        .tag { display:inline-block; background:#e0ecff; color:#2563eb; padding:5px 12px; border-radius:20px; font-size:.85rem; margin:4px 6px 0 0; }
+        footer { background:#111827; color:#9ca3af; text-align:center; padding:2rem 0; font-size:.9rem; }
+        @media(max-width:768px){ .about-content{ grid-template-columns:1fr; } }
+	.slider {position: relative;overflow: hidden;max-width: 600px;margin: 20px auto;}
+	.slider-track {display: flex;transition: transform 0.3s ease;}
+	.slider-track img {width: 100%;flex-shrink: 0;border-radius: 10px;}
+	.slider-btn {position: absolute;top: 50%;transform: translateY(-50%);background: rgba(0,0,0,0.5);color: white;border: none;padding: 10px 15px;cursor: pointer;border-radius: 50%;}
+	.prev { left: 10px; }
+	.next { right: 10px; }
+	.cv-container {width: 100%;height: 600px;border-radius: 10px;overflow: hidden;box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+	.cv-container iframe {width: 100%;height: 100%;border: none;}
+	.project:hover {transform: translateY(-5px);transition: 0.2s; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <img src="/images/profile.jpg" alt="Фото Дмитрий Чехович" class="profile-img">
+        <h1>Дмитрий Чехович</h1>
+	<p class="tagline">DevOps / SRE Engineer</p>
+	<p>CI/CD • Kubernetes • Docker • Linux • Cloud Infrastructure</p>
+        <div class="social-links">
+            <a href="https://github.com/dimin7226" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com/in/dima-chekhovich-8b5a562a4" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://t.me/dimin_22" target="_blank"><i class="fab fa-telegram"></i></a>
+            <a href="mailto:dimin7226@gmail.com"><i class="fas fa-envelope"></i></a>
+</div>
+        </div>
+    </div>
+</header>
+
+<section id="about">
+    <div class="container">
+        <h2>О себе</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>DevOps-инженер с практическим опытом построения CI/CD-пайплайнов и production-развертывания приложений.</p>
+                <p>Реализовал проект с контейнеризацией (Docker), настройкой reverse proxy (Nginx), SSL и деплоем в облаке (GCP).</p>
+                <p>Работаю с Linux-серверами, настраиваю инфраструктуру, автоматизирую процессы сборки и доставки приложений.</p>
+                <p>Интересуюсь автоматизацией, надежностью инфраструктуры и развитием DevOps-практик.</p>
+            	<p>Фокус на надежности систем, автоматизации процессов доставки ПО и анализе производительности.
+Имею опыт диагностики (логи, сеть, ресурсы), поиска узких мест и их устранения.
+	   </p>
+	    </div>
+            <div class="skills">
+                <h3>Ключевые навыки</h3>
+                <ul>
+                    <li>Linux (Ubuntu, systemd, networking, permissions)</li>
+                    <li>Docker, Docker Compose</li>
+                    <li>CI/CD: Jenkins</li>
+                    <li>Nginx (reverse proxy, HTTPS, SSL)</li>
+                    <li>PostgreSQL</li>
+                    <li>Git, Bash</li>
+                    <li>GCP (Compute Engine)</li>
+                </ul>
+                <div style="margin-top:1rem">
+                    <span class="tag">DevOps</span>
+                    <span class="tag">CI/CD</span>
+                    <span class="tag">Docker</span>
+		    <span class="tag">Kubernetes</span>
+		    <span class="tag">Ansible</span>
+                    <span class="tag">Linux</span>
+		    <span class="tag">Python</span>
+                    <span class="tag">Cloud</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <div class="container">
+        <h2>Проекты</h2>
+
+        <div class="project">
+            <h3>🚗 FixMyCar — система управления автосервисом</h3>
+            <p>Full-stack платформа с веб-интерфейсом для менеджеров и мобильным приложением (Flutter) для клиентов.</p>
+            <p><strong>Реализовано:</strong> REST API (Spring Boot), PostgreSQL, Docker-контейнеризация, CI/CD, production-деплой с HTTPS.</p>
+            <p><strong>Функциональность:</strong> управление клиентами, автомобилями, автосервисами и заявками на ремонт, интеграция с Yandex Maps.</p>
+            <p>
+                GitHub: <a href="https://github.com/dimin7226/FixMyCar" target="_blank">Backend</a> |
+                Demo: <a href="https://fixmycar.2bd.net" target="_blank">fixmycar.2bd.net</a>
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>🌐 Личный портфолио-сайт</h3>
+            <p>Развернут на виртуальной машине в Google Cloud Platform.</p>
+            <p>Настроены Linux-сервер, Nginx, домен, SSL-сертификат и HTTPS redirect.</p>
+            <p>
+                Website: <a href="https://chekhovich.publicvm.com" target="_blank">chekhovich.publicvm.com</a>
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <div class="container">
+        <h2>Образование и сертификаты</h2>
+        <p><strong>БГУИР</strong> — Компьютерная инженерия (3 курс)</p>
+        <br>
+        <p>Сертификаты:</p>
+	<div class="slider">
+   		<button class="slider-btn prev">&#10094;</button>
+
+    		<div class="slider-track">
+        	<img src="/images/certs/ansible.png" alt="Ansible сертификат">
+        	<img src="/images/certs/docker.png" alt="Docker сертификат">
+        	<img src="/images/certs/go.png" alt="Go сертификат">
+        	<img src="/images/certs/linux.png" alt="Linux сертификат">
+    	</div>
+       <button class="slider-btn next">&#10095;</button>
+   </div>
+</section>
+<section id="cv">
+    <div class="container">
+        <h2 style="text-align:center;">Моё резюме</h2>
+
+        <div class="cv-container">
+            <iframe src="/files/Dmitry_Chekhovich_DevOps_CV.pdf"></iframe>
+        </div>
+
+        <div style="text-align:center; margin-top:15px;">
+            <a href="/files/Dmitry_Chekhovich_DevOps_CV.pdf" target="_blank" class="cv-button">
+                Скачать PDF
+            </a>
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Дмитрий Чехович</p>
+        <p>chekhovich.publicvm.com</p>
+    </div>
+</footer>
+<script>
+const track = document.querySelector('.slider-track');
+const slides = document.querySelectorAll('.slider-track img');
+
+let index = 0;
+
+document.querySelector('.next').onclick = () => {
+    index = (index + 1) % slides.length;
+    updateSlider();
+};
+
+document.querySelector('.prev').onclick = () => {
+    index = (index - 1 + slides.length) % slides.length;
+    updateSlider();
+};
+
+function updateSlider() {
+    track.style.transform = `translateX(-${index * 100}%)`;
+}
+</script>
+</body>
+</html>
